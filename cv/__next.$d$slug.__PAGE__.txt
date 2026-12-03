@@ -1,458 +1,313 @@
 1:"$Sreact.fragment"
-2:I[21062,["/_next/static/chunks/0shfa0w7vx3ty.js","/_next/static/chunks/09.oixl_l63s~.js","/_next/static/chunks/0iw2vjq4a6d0m.js","/_next/static/chunks/0sn6qqg36~2tn.js","/_next/static/chunks/0pio9l_h4sf03.js","/_next/static/chunks/109g9m2a3hzoi.js"],"default"]
+2:I[21062,["/_next/static/chunks/0shfa0w7vx3ty.js","/_next/static/chunks/09.oixl_l63s~.js","/_next/static/chunks/0iw2vjq4a6d0m.js","/_next/static/chunks/0sn6qqg36~2tn.js","/_next/static/chunks/0pio9l_h4sf03.js","/_next/static/chunks/18byr7b8efhz1.js"],"default"]
 8:I[97367,["/_next/static/chunks/0shfa0w7vx3ty.js","/_next/static/chunks/09.oixl_l63s~.js","/_next/static/chunks/0iw2vjq4a6d0m.js","/_next/static/chunks/0sn6qqg36~2tn.js"],"OutletBoundary"]
 9:"$Sreact.suspense"
-3:T30b6,# 周靖人（Jasper）
+3:T3578,# 周靖人（Jasper Zhou）
 
-**爱丁堡大学 BSc (Hons) Mathematics**  
-**就读牛津大学 MSc in Mathematics and Foundations of Computer Science**（2026–2027）
+牛津大学赫特福德学院，MSc in Mathematics and Foundations of Computer Science 在读（2026–2027）。
 
-**所在地：** 英国  
-**邮箱：** *pianoart@zhoujingren.com*  
-**GitHub：** [github.com/zhoujasper](https://github.com/zhoujasper)  
-**个人网站：** [zhoujasper.github.io](https://zhoujasper.github.io/)
-
----
-
-## 个人简介
-
-我目前在牛津大学赫特福德学院就读 **MSc in Mathematics and Foundations of Computer Science**，此前在爱丁堡大学完成 BSc (Hons) Mathematics。本科阶段我的学术训练主要来自严格的证明型数学，并在代数、交换代数、逻辑、分析、复变函数和数值线性代数等课程中取得了较强成绩。
-
-我现在的主要研究兴趣在于**计算的数学基础**，尤其是**形式化验证（Formal Verification）**、**程序语言（Programming Languages）**、**证明助手（Proof Assistants）**、**类型论（Type Theory）** 和**量子计算（Quantum Computation）**。我尤其关注代数、逻辑、范畴或类型论结构如何为计算、程序正确性和信息处理提供严格保证。
-
-目前我正在为未来可能的研究方向做准备，包括**数学证明形式化**、**程序验证**、**类型系统**、**定理证明**、**算法验证**、**量子过程**、**量子程序语言**和**量子程序推理**。除了纯数学训练之外，我也完成过 CP-SAT 建模、图神经网络、统计建模、优化和仿真等计算项目。
-
----
-
-## 教育背景
-
-### 牛津大学
-**MSc in Mathematics and Foundations of Computer Science**  
-*2026–2027（在读）*
-
-- 学院：**Hertford College（赫特福德学院）**。
-- **Michaelmas 学期在修：** Quantum Processes and Computation；Computer-Aided Formal Verification；Categories, Proofs and Processes。
-- **Hilary 学期暂定：** Geometric Deep Learning；Networks；Classical and Quantum Compositional Distributional Meaning。后续选课仍可能调整。
-
-### 爱丁堡大学
-**BSc Mathematics with Honours**  
-*2023–2026*
-
-- 获得数学荣誉学士学位，毕业等级为 **First Class Honours（一等荣誉）**。
-- 通过 Direct Entry 路径入学，并在纯数学、计算数学、统计、优化和数学建模等课程中取得优秀成绩。
-- 本科毕业小组项目：**Approximation by Rationals**，指导教师为 **Professor Jim Wright**。
-- 已修的高级课程包括 **Commutative Algebra**、**Numerical Linear Algebra**、**Geometry**、**Mathematical Biology**、**Algebraic Geometry**、**Analytic Number Theory**、**Advanced Methods of Applied Mathematics**、**Topics in Applied Operational Research** 与 **Incomplete Data Analysis**。
-
-**部分代表性课程成绩**
-
-| 方向 | 代表课程与成绩 |
-|---|---|
-| 代数、逻辑与证明型数学 | Honours Algebra **97**，Commutative Algebra **95**，Fundamentals of Pure Mathematics **93**，Logic 1 **90**，Geometry **85** |
-| 分析、复变函数与微分方程 | Several Variable Calculus and Differential Equations **95**，Honours Complex Variables **94**，Honours Differential Equations **93**，Numerical Ordinary Differential Equations and Applications **86**，Honours Analysis **84** |
-| 计算、数值与应用数学 | Computing and Numerics **92**，Mathematical Biology **83**，Numerical Linear Algebra **82** |
-| 概率、统计与建模 | Statistics **84**，Probability **82**，Statistical Methodology **81** |
-
-### Pennon Education
-**A-Level Mathematics, Further Mathematics and Physics**  
-*2022–2023*
-
-- 数学、进阶数学与物理均取得 **A\*** 成绩。
-
-### 昆明市第一中学
-**高中理科教育**  
-*2020–2023*
-
-- 完成中国高中理科方向课程学习。
-- 通过数学竞赛训练与国际数学竞赛经历，较早培养了对数学问题解决与严谨推理的兴趣。
-
----
+Oxford, United Kingdom · [pianoart@zhoujingren.com](mailto:pianoart@zhoujingren.com) · [GitHub](https://github.com/zhoujasper)
 
 ## 研究兴趣
 
-- **形式化验证与证明助手：** Lean、Coq/Rocq、Isabelle/HOL、数学证明形式化、程序正确性、算法验证、定理证明。
-- **程序语言与类型论：** lambda calculus、类型系统、操作语义、程序逻辑、证明与程序之间的对应、可信软件。
-- **量子计算与量子信息：** 量子算法、量子过程、量子程序语言、范畴量子力学、ZX-calculus、量子程序推理。
-- **计算中的代数与逻辑方法：** 代数、交换代数、逻辑、范畴结构以及具有数学基础的理论计算机科学。
+量子验证、形式化方法、量子计算、逻辑与程序语言。数学训练来自代数、分析、严格证明与数学写作；目前通过硕士课程探索计算的数学基础，Lean 仅作探索性使用。
 
----
+## 教育背景
 
-## 代表项目经历
+### 牛津大学，赫特福德学院
+
+**MSc Mathematics and Foundations of Computer Science，2026–2027（在读）**
+
+- 当前课程：Quantum Processes and Computation；Categories, Proofs and Processes；Computer-Aided Formal Verification。
+- Hilary 学期暂定课程：Geometric Deep Learning；Networks；Classical and Quantum Compositional Distributional Meaning。尚未作为已完成课程列出。
+
+### 爱丁堡大学
+
+**BSc (Hons) Mathematics，2023–2026，一等荣誉学位**
+
+- 直接进入二年级。
+- 部分成绩：Honours Algebra 97%；Commutative Algebra 95%；Honours Complex Variables 94%；Honours Differential Equations 93%；Computing and Numerics 92%；Logic 1 90%。
+- 毕业小组项目：Approximation by Rationals；导师：Jim Wright 教授。
+
+## 项目
+
+### 有理数逼近
+
+**四年级小组项目 · 爱丁堡大学（导师：Jim Wright教授）** · 2025年–2026年
+
+这是我关于丢番图逼近的毕业年纯数学项目。项目围绕一个基本问题展开：实数究竟能被有理数逼近到什么程度？围绕这一问题，报告系统梳理了连分数、刘维尔定理、图厄定理，以及它们与佩尔方程、二元齐次多项式和狄利克雷单位定理之间的联系。这个项目主要是理论性和综述性的：它不仅要求理解单个结果本身，还要求将它们组织成一个具有清晰逻辑推进的连贯数学叙述。在我所有项目中，这个项目最能代表我对纯数学的长期兴趣，尤其是数论及其相邻的代数方向。
+
+[报告](/projects/Project_Approximation_by_Rationals.pdf) · [补充材料](https://github.com/zhoujasper/approximation_by_rational_supplementary)
+
+### ZX-Draw
+
+**ZX-calculus 可视化编辑器** · 2026–Present
+
+我开发的浏览器端 ZX-calculus 编辑器支持交互绘图、LaTeX 导入导出和 PyZX/ZXLive 图格式互通。计算引擎通过比较图的矩阵来检查受支持的化简步骤，并对受支持的相位使用精确分圆算术。这属于计算检查，不代表通用形式化验证。
+
+[打开应用](https://zx-draw.6pin.work) · [GitHub](https://github.com/zhoujasper/ZX-Draw)
+
+### Figura
+
+**支持 TikZ 导入导出的数学绘图工具** · 2026–Present
+
+我开发的 Figura 是面向数学写作的浏览器绘图工具，支持自动机、范畴图、电路、几何与 ZX-calculus 图形，提供 KaTeX 数学标签及可编辑的 TikZ 导入导出。多页面、图层和可配置工具栏支持不同绘图流程。
+
+[GitHub](https://github.com/zhoujasper/Figura)
 
 ### Silk Math Preview
-**开源 Visual Studio Code 扩展** · *开发与维护*
 
-*2026 年至今*
+**Visual Studio Code 数学写作工具** · 2026年
 
-- 使用 **TypeScript** 开发实时 LaTeX 公式预览扩展，支持 TeX、Markdown、MDX、Quarto 与 Jupyter 笔记本，已在 [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=silkmath.silk-math-preview) 发布。
-- 实现工作区自定义宏支持、公式补全、本地图片 OCR，以及通过本地 WebAssembly 渲染器提供的可选 TikZ／pgfplots 预览。
-- 维护增量扫描、缓存与异步渲染，针对编辑器交互和文档解析开展回归检查与修复。
-- [源代码](https://github.com/zhoujasper/silk-math-preview)。
+我开发并维护 Silk Math Preview，一款已在 Visual Studio Marketplace 发布的开源 TypeScript 扩展。它在 TeX、Markdown、MDX、Quarto 和 Jupyter 笔记本中提供实时 MathJax 预览，支持工作区自定义宏、公式补全和本地截图／图片 OCR。可选的 TikZ 与 pgfplots 预览使用首次下载后在本地运行的 WebAssembly 渲染器。开发工作涉及公式增量扫描、缓存、异步渲染、跨平台打包和回归修复。
 
-### 有理数逼近（Approximation by Rationals）
-**爱丁堡大学四年级小组项目** · *指导教师：Professor Jim Wright*  
-*2025–2026*
+[商店页](https://marketplace.visualstudio.com/items?itemName=silkmath.silk-math-preview) · [GitHub](https://github.com/zhoujasper/silk-math-preview)
 
-- 参与一个关于**丢番图逼近**的证明型数学项目，核心问题是研究实数能够被有理数逼近到何种程度。
-- 系统整理并研究了**连分数**、**Liouville 定理**、**Thue 定理**，以及它们与 **Pell 方程**、**二元齐次多项式**和 **Dirichlet 单位定理**之间的联系。
-- 进一步提升了严格证明、数学写作、文献组织和将多个数论与代数主题整合为连贯逻辑叙述的能力。
-- 这个项目也推动我思考如何将证明型数学训练进一步延伸到数学证明形式化、定理证明和机械化推理中。
+### PhD Atlas
 
-### 数学课程排课的约束规划模型
-**爱丁堡大学 Topics in Applied Operational Research 期末项目** · *组长*  
-*2026*
+**可自托管的博士申请工作空间** · 2026
 
-- 主导开发并分析了一个面向爱丁堡大学荣誉年级数学课程排课问题的大规模 **CP-SAT 模型**。
-- 对课程时间安排、学生选课结构、联合学位学生的外院固定课程表、学生层面的冲突可行性以及课表质量规则进行了建模。
-- 使用 **Google OR-Tools CP-SAT**，并通过学生类型聚合减少模型规模，同时保留关键的组合结构与项目层面约束。
-- 这个项目让我进一步关注形式化建模、计算保证，以及实际约束系统与严格正确性/验证问题之间的联系。
+我开发 PhD Atlas，一款管理博士申请流程的开源工具。公开版本面向个人使用，将申请记录、可复用的个人材料、资助信息和往来记录放在同一个工作空间中，支持自托管网页部署及桌面安装包。
 
-### 基于随机游走的图神经网络
-**暑期研究项目**  
-*2025 年夏季*
+[下载安装](https://github.com/zhoujasper/phd-atlas/releases) · [GitHub](https://github.com/zhoujasper/phd-atlas)
 
-- 研究**基于随机游走的图神经网络方法**是否能够相较标准消息传递型 GNN 提升表达能力。
-- 学习并分析了 **oversmoothing** 与 **oversquashing** 等图神经网络中的典型局限，并梳理了图卷积网络与图注意力网络等模型结构。
-- 探索具有理论动机的随机游走方案，并考虑其在**超图**上的推广。
-- 该项目让我接触到图论、表示学习以及机器学习模型中的理论结构问题。
+### 面向数学课程排课的约束规划
+
+**TAOR 期末项目 · 爱丁堡大学 · 团队负责人** · 2026年
+
+这个项目研究的是爱丁堡大学数学荣誉课程拟议改革方案下的排课可行性。借助 Google OR-Tools，我参与构建了一个大规模 CP-SAT 模型，用来同时刻画课程安排、学生选课结构、双学位学生校外固定课表，以及一系列课表质量规则。项目中的一个关键建模思想是学生类型聚合：我们不是逐个建模每位学生，而是将具有相同项目结构和外部课表的学生分组，从而在保留问题核心组合结构的同时减少模型规模。随后，我们设计并比较了多个情景变体，以分析午休规则、早上9点限制、紧凑性要求以及连续讲座约束如何影响可行性。最终结果表明，在合适的规则集合下，可以在大规模条件下实现零冲突课表；而过于严格的讲座块约束则会对联合培养项目学生造成不成比例的负面影响。这个项目是我在优化、数学建模和大规模计算实验方面最有代表性的成果之一。
+
+[报告](/projects/TAOR_Project_Final.pdf) · [GitHub（中期版本）](https://github.com/zhoujasper/TAOR-Project-Group-1)
 
 ### 英国冬季峰值电力需求的定量建模
-**统计建模项目** · *组长*  
-*2025 年 4 月–5 月*
 
-- 带领小组基于 1991 至 2014 年的历史数据，对英国冬季峰值电力需求进行统计建模。
-- 建立多因素线性回归框架，将可再生能源发电量、季节性结构和工作日效应纳入模型。
-- 设计自动化模型选择流程，结合 **五折交叉验证**、**AIC** 与 **BIC**。
-- 该项目体现了我在可复现建模、验证和定量结果表达方面的经验。
+**统计建模项目 · 团队负责人** · 2025年4月–5月
 
-### BoxCar 拼车系统仿真研究
-**数据驱动的离散事件仿真项目** · *组长*  
-*2026 年 2 月*
+在这个项目中，我带领团队使用 1991 年至 2014 年的历史数据，为英国冬季峰值电力需求建立统计模型。该模型采用多因素线性回归框架，纳入可再生能源发电、季节效应和工作日结构，以同时提升可解释性与预测性能，其更广泛的目标是在严寒冬季条件下估计备用容量需求。除了回归模型本身，我还构建了一个基于五折交叉验证并结合 AIC/BIC 比较的自动化模型选择流程，使模型验证更加系统，也显著提高了效率。这个项目非常适合放在个人网站上，因为它展示了我处理真实数据、设计可解释统计模型，以及将建模、验证和分析整合进统一工作流程的能力。
 
-- 构建了一个拼车系统的离散事件仿真模型，刻画乘客到达、司机可用性、匹配、行程执行、取消、收入与成本等过程。
-- 使用**最大似然估计**重新估计关键参数，并比较调整后模型与原始基准模型的表现。
-- 分析了乘客服务质量、司机收入、平台盈利能力与系统平衡之间的权衡。
+[报告](/projects/Modelling_of_Winter_Peak_Electricity_Demand.pdf)
 
-### 战略劳动力分配优化
-**优化建模项目** · *组长*  
-*2025 年 4 月*
+### BoxCar 网约车系统仿真研究
 
-- 将一家咨询公司的劳动力分配问题形式化为线性 / 整数优化模型。
-- 在角色限制、差旅成本、bench 政策、远程工作限制、外包选项和中断情景等约束下，对不同地区、项目和职级的顾问进行分配。
-- 使用 **Xpress** 求解模型，并评估需求变化、远程工作惩罚、外包成本和交通中断等情景。
-- 该项目体现了我的结构化建模与计算实验能力。
+**数据驱动离散事件仿真项目 · 团队负责人** · 2026年2月
+
+这个项目通过数据驱动的离散事件仿真研究一个网约车系统的运营表现。我和一位队友共同建立了一个模型，用来刻画乘客到达、司机供给、基于距离的匹配、行程执行，以及与之相关的收入和成本结构。我们首先检验了项目说明中给出的参数值是否与观测数据在统计上一致，并发现默认配置会使系统接近饱和，从而导致更长的等待时间、更高的取消率以及更弱的净收益。随后，我们使用极大似然方法重新估计了关键参数，并将调整后的基线与原始设定进行比较。最后，我们设计了若干情景来分析乘客服务质量、司机收入、盈利能力以及系统平衡之间的权衡。项目的一个核心结论是：单纯增加司机供给并不是改善服务最稳健的方法；更高效的匹配机制和更少的空驶里程，往往才是更可持续的运营改进方向。
+
+[报告](/projects/BoxCar_Ride-Sharing_Simulation.pdf) · [GitHub](https://github.com/zhoujasper/Simulation_Project_1_Group_48)
+
+### 战略性劳动力配置优化
+
+**优化建模项目 · 团队负责人** · 2025年4月
+
+这个项目考虑的是一家咨询公司的多项目劳动力配置问题。目标是在满足岗位限制、差旅成本、闲置政策以及其他业务规则的前提下，将顾问分配到不同项目、地点和职级中，并同时最大化总利润。我使用 Xpress 构建并求解了一个线性/整数优化模型，用于处理跨多个地区的 13 个项目；随后又将分析扩展到更具现实意义的战略情景中，包括需求波动、远程办公惩罚、外包成本以及爱尔兰交通中断。结果表明，例如适度使用远程办公能够显著降低差旅成本，但当远程容量达到项目需求的大约 15% 后，其边际收益会逐渐趋于平缓。项目还表明，在发生扰动时，过度依赖跨区域调配会削弱系统韧性。总体而言，这是一个很好的应用优化项目，展示了数学规划如何支持现实管理决策。
+
+[报告](/projects/Strategic_Workforce_Allocation_Optimization.pdf)
 
 ### 多阶段笔记本电脑制造系统仿真研究
-**制造系统仿真项目** · *组长*  
-*2026 年 4 月*
 
-- 使用 **Simul8** 构建多阶段笔记本电脑制造系统的离散事件仿真模型，包含阻塞、返工、库存控制、部件匹配和订单层面的同步机制。
-- 对到达间隔和加工时间数据进行了输入分析，使用 **AIC**、**BIC**、**Kolmogorov–Smirnov 检验**和**最大似然估计**进行分布拟合与验证。
-- 识别系统瓶颈，并设计逐步改进实验。
+**制造系统仿真项目 · 团队负责人** · 2026年4月
 
----
+这个项目使用 Simul8 构建了一个多阶段笔记本电脑制造系统的离散事件仿真模型。我们首先对到达间隔时间和多组加工时间数据进行了输入分析，使用 AIC、BIC、KS 检验和极大似然估计来选择合适的概率模型。随后，我们将阻塞、返工、库存控制、部件匹配以及订单层面的同步机制嵌入到完整仿真框架中。基线模型揭示出系统性能较差，平均循环时间约为 1575 分钟，其中机壳制造线被识别为主要瓶颈。在这些发现基础上，我们设计了一系列渐进式改进实验，进一步揭示了铝材供应、硬盘可用性以及工作台容量等分层瓶颈。最终改进后的模型将平均循环时间降低到约 1242 分钟，吞吐率由每小时 2.82 台提升到 7.14 台，并显著降低了拒绝率。这个项目很好地展示了我在输入建模、系统诊断、实验仿真和运营解释方面的工作。
 
-## 教学、领导与学生代表经历
+[报告](/projects/Multi-Stage_Laptop_Manufacturing_System_Simulation.pdf)
+
+## 教学、学生代表与志愿服务
 
 ### MathPALS Leader
-**爱丁堡大学学生会 / 爱丁堡大学数学学院**  
-*2024 年 4 月–2026 年 6 月*
 
-- 为一年级数学学生组织非正式的同伴辅助学习活动，营造支持性的小组讨论环境。
-- 帮助学生讨论核心课程问题，理解抽象数学概念，并提升数学问题解决的信心。
-- 练习在不给出直接答案的情况下引导讨论，并与其他学生负责人共同准备学习活动。
+**爱丁堡大学学生会 / 爱丁堡大学数学学院** · 2024年4月 - 2026年6月
 
-### Student Representative
-**爱丁堡大学学生会 / 爱丁堡大学数学学院**  
-*2024 年 9 月–2025 年 6 月*
+为一年级数学学生组织每周同伴学习讨论，讲解抽象概念并与其他学生负责人共同备课。学校记录确认了 2024/25 学年的 MathPALS Leader 经历，以及 2025/26 学年继续任职的经历。
 
-- 代表数学专业学生收集关于教学、评估、学习负担、学习资源和整体学术体验的反馈。
-- 通过学生代表机制和师生联络渠道向学院传达学生意见和建议。
-- 在将学生反馈转化为建设性建议的过程中，提升了沟通、协调和问题解决能力。
+### 学生代表
+
+**爱丁堡大学学生会 / 爱丁堡大学数学学院** · 2024年9月 - 2025年6月
+
+于 2024/25 学年担任 Mathematics（MMath Hons）项目学生代表，收集学生意见并在师生联络委员会会议中反馈，支持教学与课程改进。
 
 ### 学生志愿者
-**爱丁堡大学学生会 / Saltire Awards**  
-*2025*
 
-- 完成至少 **25 小时**志愿服务，并获得 Saltire Awards “The Approach” 证书。
+**爱丁堡大学学生会 / Saltire Awards** · 2025年
+
+在爱丁堡大学学生会完成至少25小时志愿服务，并获得 Saltire Awards 的 “The Approach” 证书，以表彰我对学生生活和社区活动的贡献。这段经历让我在学术学习之外更深入地参与校园公共事务，也体现了我对志愿服务、社区参与以及学生支持活动的持续投入。
 
 ### 志愿者 / 优秀志愿者
-**云南民族博物馆，昆明，中国**  
-*2021–2023*
 
-- 参与面向公众的博物馆文化服务，协助传播云南多民族文化。
-- 因志愿服务表现优秀，被评为**优秀志愿者**。
+**云南民族博物馆，中国昆明** · 2021年 - 2023年
 
----
+在云南民族博物馆参与志愿服务，并因在志愿服务活动中表现优秀而获得“优秀志愿者”称号。这段经历主要涉及面向公众的博物馆文化服务，支持向参观者介绍和传播云南多民族文化遗产。通过这一经历，我增强了责任意识、文化理解能力，也提升了与不同背景人群沟通交流的信心。
 
-## 奖项与荣誉
+## 学术荣誉
 
-- **Napier Medal and Gangadhar Balwant Gadgil Prize**, 爱丁堡大学，2026。因四年级最杰出的学业表现获奖。
-- **United Kingdom Best Pairs Entry**, Simon Marais Mathematics Competition, 2025。与 Kevin Zhao 合作获得 West Division 英国最佳双人组成绩。
-- **专业第 3 / 年级前 5%**, 爱丁堡大学数学学院，2025。2024/25 学年排名为专业 3/24，年级 4/120。
-- **Kelland Memorial Prize**, University of Edinburgh, 2024。授予二年级直入数学学生中的优异表现者。
-- **William and Isabella Dick Prize**, University of Edinburgh, 2024。授予二年级数学考试表现优异者。
-- **School of Mathematics Vacation Scholarship**, University of Edinburgh, 2024。获得数学学院暑期研究资助。
-- **Top 25% Worldwide**, Euclid Mathematics Contest, 2023。获得 Waterloo CEMC Euclid Contest Certificate of Distinction。
-- **中国数学奥林匹克省级三等奖**, 2021。
+- **Napier Medal and Gangadhar Balwant Gadgil Prize (2025/26)**. 获奖依据为爱丁堡大学数学四年级的优异学业表现。
+- **英国最佳双人组成绩 (2025年)**. 我与 Kevin Zhao 搭档，在 2025 年 Simon Marais Mathematics Competition 西赛区中取得英国参赛队伍中的最佳双人组成绩，得分为 21 分。官方结果页将我们列为 United Kingdom 的 Best pairs entry by country。这个奖项对我而言尤其有意义，因为这项竞赛更强调大学层面的创造性、证明型数学解题能力，而不仅仅是常规计算。比赛结果可见[此处](https://www.simonmarais.org/west-division.html)。
+- **项目排名 3/24，年级排名 4/120 (2024/25)**. 爱丁堡大学数学学院 2024/25 学年排名：项目内第 3 名（24 人），年级第 4 名（120 人）。
+- **Kelland Memorial Prize (2023/24)**. 表彰直接进入二年级、当年首次修读数学课程的学生所取得的优异成绩。
+- **William and Isabella Dick Prize (2023/24)**. 表彰在爱丁堡大学二年级学位考试中取得的优异成绩。
+- **Euclid 数学竞赛全球前25% (2023年)**. 在 Euclid Mathematics Contest 中获得全球前 25% 的成绩。按照竞赛官方奖项设置，这对应于 Certificate of Distinction。该竞赛由滑铁卢大学 Centre for Education in Mathematics and Computing 组织，是最具代表性的国际中学阶段数学竞赛之一，尤其强调严谨的书面解答能力与数学问题求解能力。官方竞赛信息可见[此处](https://cemc.uwaterloo.ca/contests/euclid)。
+- **中国数学奥林匹克（省级）三等奖 (2021年)**. 在中国数学奥林匹克竞赛体系中获得省级三等奖。该成绩体现了我在高中阶段持续接受竞赛训练，并在奥林匹克风格的数学问题求解中取得了较强表现。
 
----
+## 技能与其他信息
 
-## 技能
+- **计算与开发：** Python、NumPy、Pandas、Matplotlib、PyTorch、R、Google OR-Tools CP-SAT、TypeScript、React、Node.js、SQLite、Git/GitHub、LaTeX、Xpress、Simul8、Excel VBA。
+- **证明工具：** Lean（探索性使用）。
+- **语言：** 英语、中文（普通话）。
+- **兴趣：** 数学教学、钢琴、摄影、羽毛球。
+- **公开学习资料：** [本科数学笔记与技能实验](/more/)。
+4:T33f5,# Jingren (Jasper) Zhou
 
-**数学与理论基础**  
-严格证明写作、数学表达、代数、交换代数、逻辑、分析、数值线性代数、优化建模、统计建模、仿真和模型验证。
+MSc student in Mathematics and Foundations of Computer Science, Hertford College, University of Oxford (2026–2027).
 
-**编程与计算工具**  
-Python、NumPy、Pandas、Matplotlib、PyTorch、R、Google OR-Tools CP-SAT、TypeScript、VS Code Extension API、MathJax、Xpress、Simul8、Excel VBA。
-
-**正在发展的研究工具与兴趣**  
-Lean 4、Coq/Rocq、Isabelle/HOL、SAT/SMT 求解、Z3、定理证明、量子编程与量子验证工具。
-
-**学术与办公工具**  
-LaTeX、Overleaf、Git、GitHub、Microsoft Word、Excel、PowerPoint、Adobe Photoshop。
-
-**语言**  
-中文：母语。  
-英文：流利。
-
----
-
-## 其他兴趣
-
-- 钢琴，已获得十级证书。
-- 阅读、摄影、数独和羽毛球。
-
----
-
-## 推荐人
-
-可根据需要提供。
-4:T3613,# Jingren Zhou (Jasper)
-
-**BSc (Hons) Mathematics, University of Edinburgh**  
-**MSc Student in Mathematics and Foundations of Computer Science, University of Oxford** *(2026–2027)*
-
-**Location:** United Kingdom  
-**Email:** *pianoart@zhoujingren.com*  
-**GitHub:** [github.com/zhoujasper](https://github.com/zhoujasper)  
-**Personal Website:** *[zhoujasper.github.io](https://zhoujasper.github.io/)*
-
----
-
-## Profile
-
-I am an MSc student in **Mathematics and Foundations of Computer Science** at the University of Oxford (Hertford College), after completing my BSc (Hons) Mathematics at the University of Edinburgh. My academic background is primarily in rigorous proof-based mathematics, with strong results in algebra, commutative algebra, logic, analysis, complex variables, and numerical linear algebra.
-
-My current research interests lie in the **mathematical foundations of computation**, especially **formal verification**, **programming languages**, **proof assistants**, **type theory**, and **quantum computation**. I am particularly interested in research areas where algebraic, logical, categorical, or type-theoretic structures provide rigorous guarantees about computation, correctness, and information.
-
-I am preparing for research directions around **formalised mathematics**, **program verification**, **type systems**, **theorem proving**, **verified algorithms**, **quantum processes**, **quantum programming languages**, and **quantum program reasoning**. Alongside my pure mathematical background, I have completed computational projects in CP-SAT modelling, graph neural networks, statistical modelling, optimisation, and simulation.
-
----
-
-## Education
-
-### University of Oxford
-**MSc in Mathematics and Foundations of Computer Science**  
-*2026–2027 (in progress)*
-
-- College: **Hertford College**.
-- **Current Michaelmas courses:** Quantum Processes and Computation; Computer-Aided Formal Verification; Categories, Proofs and Processes.
-- **Planned Hilary courses:** Geometric Deep Learning; Networks; Classical and Quantum Compositional Distributional Meaning. These choices remain provisional.
-
-### University of Edinburgh
-**BSc Mathematics with Honours**  
-*2023–2026*
-
-- Graduated with **First Class Honours**.
-- Entered directly into second year and achieved strong results across pure mathematics, computational mathematics, statistics, optimisation, and mathematical modelling.
-- Final-year group project: **Approximation by Rationals**, supervised by **Professor Jim Wright**.
-- Selected advanced modules include **Commutative Algebra**, **Numerical Linear Algebra**, **Geometry**, **Mathematical Biology**, **Algebraic Geometry**, **Analytic Number Theory**, **Advanced Methods of Applied Mathematics**, **Topics in Applied Operational Research**, and **Incomplete Data Analysis**.
-
-**Selected academic results**
-
-| Area | Selected courses and marks |
-|---|---|
-| Algebra, logic, and proof-based mathematics | Honours Algebra **97**, Commutative Algebra **95**, Fundamentals of Pure Mathematics **93**, Logic 1 **90**, Geometry **85** |
-| Analysis, complex variables, and differential equations | Several Variable Calculus and Differential Equations **95**, Honours Complex Variables **94**, Honours Differential Equations **93**, Numerical Ordinary Differential Equations and Applications **86**, Honours Analysis **84** |
-| Computational, numerical, and applied mathematics | Computing and Numerics **92**, Mathematical Biology **83**, Numerical Linear Algebra **82** |
-| Probability, statistics, and modelling | Statistics **84**, Probability **82**, Statistical Methodology **81** |
-
-### Pennon Education
-**A-Level Mathematics, Further Mathematics, and Physics**  
-*2022–2023*
-
-- Achieved **A\*** in Mathematics, **A\*** in Further Mathematics, and **A\*** in Physics.
-
-### Kunming No. 1 High School
-**Senior Secondary Education, Science Track**  
-*2020–2023*
-
-- Completed a rigorous science-track curriculum in China.
-- Developed early interests in mathematical problem solving through olympiad-style training and international mathematics competitions.
-
----
+Oxford, United Kingdom · [pianoart@zhoujingren.com](mailto:pianoart@zhoujingren.com) · [GitHub](https://github.com/zhoujasper)
 
 ## Research Interests
 
-- **Formal Verification and Proof Assistants:** Lean, Coq/Rocq, Isabelle/HOL, formalised mathematics, program correctness, verified algorithms, theorem proving.
-- **Programming Languages and Type Theory:** lambda calculus, type systems, operational semantics, program logics, proof/program correspondence, certified software.
-- **Quantum Computation and Quantum Information:** quantum algorithms, quantum processes, quantum programming languages, categorical quantum mechanics, ZX-calculus, quantum program reasoning.
-- **Algebraic and Logical Methods in Computation:** algebra, commutative algebra, logic, categorical structures, and mathematically grounded theoretical computer science.
+Quantum verification, formal methods, quantum computing, logic and programming languages. My background is in algebra, analysis, rigorous proof and mathematical writing; I am developing my understanding of the mathematical foundations of computation through MSc coursework. My use of Lean is exploratory.
 
----
+## Education
 
-## Selected Projects
+### University of Oxford, Hertford College
 
-### Silk Math Preview
-**Open-Source Visual Studio Code Extension** · *Developer and Maintainer*
+**MSc Mathematics and Foundations of Computer Science, 2026–2027 (in progress)**
 
-*2026–Present*
+- Current courses: Quantum Processes and Computation; Categories, Proofs and Processes; Computer-Aided Formal Verification.
+- Provisional Hilary courses: Geometric Deep Learning; Networks; Classical and Quantum Compositional Distributional Meaning. These are planned, not completed courses.
 
-- Developed a **TypeScript** extension for live LaTeX formula previews in TeX, Markdown, MDX, Quarto and Jupyter notebooks; published on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=silkmath.silk-math-preview).
-- Implemented workspace macro support, formula completion, local image OCR and optional TikZ/pgfplots previews using a local WebAssembly renderer.
-- Maintain incremental scanning, caching and asynchronous rendering, with regression checks and fixes for editor interaction and document parsing.
-- [Source code](https://github.com/zhoujasper/silk-math-preview).
+### University of Edinburgh
+
+**BSc (Hons) Mathematics, 2023–2026 — First Class Honours**
+
+- Direct entry into Year 2.
+- Selected marks: Honours Algebra 97%; Commutative Algebra 95%; Honours Complex Variables 94%; Honours Differential Equations 93%; Computing and Numerics 92%; Logic 1 90%.
+- Final-year group project: Approximation by Rationals, supervised by Professor Jim Wright.
+
+## Projects
 
 ### Approximation by Rationals
-**Year 4 Group Project, University of Edinburgh** · *Supervisor: Professor Jim Wright*  
-*2025–2026*
 
-- Developed a proof-based mathematical account of **Diophantine approximation**, centred on how real numbers can be approximated by rationals.
-- Studied **continued fractions**, **Liouville's theorem**, **Thue's theorem**, and their connections with **Pell equations**, **binary homogeneous polynomials**, and **Dirichlet's Unit Theorem**.
-- Strengthened skills in rigorous proof, mathematical exposition, literature organisation, and building a coherent logical narrative across number theory and algebra.
-- This project motivates my interest in transferring proof-based mathematical training toward formalised mathematics, theorem proving, and mechanised reasoning.
+**Year 4 Group Project · University of Edinburgh (Supervisor: Professor Jim Wright)** · 2025–2026
+
+This is my final-year pure mathematics project on Diophantine approximation. The project is centred on the question of how well real numbers can be approximated by rationals, and develops a structured account of continued fractions, Liouville's theorem, Thue's theorem, and their connections with Pell equations, binary homogeneous polynomials, and Dirichlet's Unit Theorem. The project strengthened my ability to organise mathematical literature, write rigorous proofs, and build a coherent logical narrative across number theory and algebra. It also motivates my current interest in transferring proof-based mathematical training toward formalised mathematics, theorem proving, proof assistants, and mechanised reasoning.
+
+[Report](/projects/Project_Approximation_by_Rationals.pdf) · [Supplementary material](https://github.com/zhoujasper/approximation_by_rational_supplementary)
+
+### ZX-Draw
+
+**A visual editor for ZX-calculus** · 2026–Present
+
+I develop a browser-based ZX-calculus editor with interactive diagrams, LaTeX import and export, and PyZX/ZXLive graph interchange. Its computational engine compares diagram matrices and checks supported simplification steps, using exact cyclotomic arithmetic for supported phases. These are computational checks, rather than a claim of general formal verification.
+
+[Open app](https://zx-draw.6pin.work) · [GitHub](https://github.com/zhoujasper/ZX-Draw)
+
+### Figura
+
+**Mathematical diagrams with TikZ import and export** · 2026–Present
+
+I develop Figura, a browser-based diagram editor for mathematical writing. It supports automata, category diagrams, circuits, geometry and ZX-calculus, with KaTeX labels and editable TikZ import and export. Pages, layers and configurable toolbars support different diagramming workflows.
+
+[GitHub](https://github.com/zhoujasper/Figura)
+
+### Silk Math Preview
+
+**A mathematics toolkit for Visual Studio Code** · 2026
+
+I develop and maintain Silk Math Preview, an open-source TypeScript extension published on the Visual Studio Marketplace. It provides live MathJax previews in TeX, Markdown, MDX, Quarto and Jupyter notebooks, with workspace macro support, formula completion and local screenshot/image OCR. Optional TikZ and pgfplots previews use a local WebAssembly renderer downloaded on first use. Development includes incremental formula scanning, caching, asynchronous rendering, cross-platform packaging and regression fixes.
+
+[Marketplace](https://marketplace.visualstudio.com/items?itemName=silkmath.silk-math-preview) · [GitHub](https://github.com/zhoujasper/silk-math-preview)
+
+### PhD Atlas
+
+**A self-hosted workspace for PhD applications** · 2026
+
+I develop PhD Atlas, an open-source workspace for managing the PhD application process. The public edition is designed for personal use and brings application records, reusable profile materials, funding and correspondence into one place. It supports self-hosted web deployment and desktop packages.
+
+[Downloads](https://github.com/zhoujasper/phd-atlas/releases) · [GitHub](https://github.com/zhoujasper/phd-atlas)
 
 ### Constraint Programming for Mathematics Timetabling
-**TAOR Final Project, University of Edinburgh** · *Team Leader*  
-*2026*
 
-- Led the development and analysis of a large-scale **CP-SAT model** for honours-level Mathematics timetabling at the University of Edinburgh.
-- Modelled course scheduling, student choice structures, fixed outside-school timetables for joint-degree students, clash feasibility, and timetable-quality rules.
-- Used **Google OR-Tools CP-SAT** with student-type aggregation to reduce model size while preserving key combinatorial and programme-level structures.
-- The project strengthened my interest in formal modelling, computational guarantees, and the gap between practical constraint systems and rigorous correctness/verification questions.
+**TAOR Final Project · University of Edinburgh · Team Leader** · 2026
 
-### Random-Walk-Based Graph Neural Networks
-**Vacation Research Project**  
-*Summer 2025*
+This project investigates the timetable feasibility of a proposed redesign of the honours Mathematics curriculum at the University of Edinburgh. Using Google OR-Tools, I helped develop a large-scale CP-SAT model that captures course scheduling, student choice structures, fixed outside-school timetables for joint-degree students, student-level clash feasibility, and timetable-quality rules. A key modelling idea is student-type aggregation: instead of modelling every student individually, students with the same programme structure and external timetable are grouped together to reduce model size while preserving the essential combinatorial structure of the problem. While the project is applied in setting, it strengthened my interest in formal modelling, computational guarantees, and the gap between practical constraint systems and rigorous correctness or verification questions.
 
-- Investigated whether **random-walk-based graph neural network methods** can improve expressivity compared with standard message-passing GNNs.
-- Studied limitations such as **oversmoothing** and **oversquashing**, and reviewed architectures including graph convolutional and graph attention networks.
-- Explored theoretically motivated random-walk schemes and considered extensions to **hypergraphs**, where higher-order relationships cannot be fully captured by ordinary graph structures.
-- Developed research skills at the intersection of graph theory, machine learning, representation learning, and mathematical modelling.
+[Report](/projects/TAOR_Project_Final.pdf) · [GitHub (mid-project version)](https://github.com/zhoujasper/TAOR-Project-Group-1)
 
 ### Quantitative Modelling of Winter Peak Electricity Demand in Great Britain
-**Statistical Modelling Project** · *Team Leader*  
-*April–May 2025*
 
-- Led a team project modelling winter peak electricity demand in Great Britain using historical data from 1991 to 2014.
-- Built a multi-factor linear regression framework incorporating renewable generation, seasonal structure, and weekday effects.
-- Designed an automated model-selection workflow using **five-fold cross-validation**, **AIC**, and **BIC**.
-- Strengthened experience in reproducible modelling, validation, and communicating mathematical results from data.
+**Statistical Modelling Project · Team Leader** · Apr–May 2025
+
+In this project, I led a team in building a statistical model for winter peak electricity demand in Great Britain using historical data from 1991 to 2014. The model uses a multi-factor linear regression framework that incorporates renewable generation, seasonal effects, and weekday structure. I also built an automated model-selection workflow based on five-fold cross-validation together with AIC/BIC comparisons. The project developed my experience in reproducible modelling, statistical validation, and communicating quantitative results.
+
+[Report](/projects/Modelling_of_Winter_Peak_Electricity_Demand.pdf)
 
 ### BoxCar Ride-Sharing Simulation Study
-**Data-Driven Discrete-Event Simulation Project** · *Team Leader*  
-*February 2026*
 
-- Built a discrete-event simulation model of a ride-sharing system, capturing rider arrivals, driver availability, matching, trip execution, cancellations, revenue, and costs.
-- Re-estimated key parameters using **maximum likelihood methods** and compared adjusted and original baselines.
-- Analysed trade-offs between rider service quality, driver earnings, profitability, and system balance.
+**Data-Driven Discrete-Event Simulation Project · Team Leader** · Feb 2026
+
+This project studies the operational performance of a ride-sharing system through a data-driven discrete-event simulation. Together with a teammate, I built a model that captures rider arrivals, driver availability, distance-based matching, trip execution, cancellations, revenue, and costs. We examined whether the project parameters were statistically consistent with observed data, re-estimated key parameters using maximum likelihood methods, and analysed trade-offs between service quality, driver earnings, profitability, and system balance.
+
+[Report](/projects/BoxCar_Ride-Sharing_Simulation.pdf) · [GitHub](https://github.com/zhoujasper/Simulation_Project_1_Group_48)
 
 ### Strategic Workforce Allocation Optimisation
-**Optimisation Modelling Project** · *Team Leader*  
-*April 2025*
 
-- Formulated and solved a workforce allocation problem for a consulting firm using linear/integer optimisation.
-- Used **Xpress** to evaluate scenarios involving role restrictions, transport disruption, remote-work limits, outsourcing, and demand variability.
-- Developed experience in mathematical programming, structured modelling, and computational experimentation.
+**Optimisation Modelling Project · Team Leader** · Apr 2025
+
+This project considers a multi-project workforce allocation problem for a consulting firm. I used Xpress to formulate and solve a linear/integer optimisation model across projects, locations, and consultant levels, while respecting role restrictions, travel costs, bench policies, remote-work limits, outsourcing options, and disruption scenarios. The project developed my experience in mathematical programming, scenario analysis and structured computational experimentation.
+
+[Report](/projects/Strategic_Workforce_Allocation_Optimization.pdf)
 
 ### Multi-Stage Laptop Manufacturing System Simulation Study
-**Manufacturing System Simulation Project** · *Team Leader*  
-*April 2026*
 
-- Developed a **Simul8** discrete-event simulation of a multi-stage laptop manufacturing system with blocking, rework, inventory control, component matching, and order-level synchronisation.
-- Conducted input analysis using **AIC**, **BIC**, **Kolmogorov–Smirnov testing**, and **maximum likelihood estimation**.
-- Diagnosed system bottlenecks and designed progressive improvement experiments.
+**Manufacturing System Simulation Project · Team Leader** · Apr 2026
 
----
+This project develops a Simul8 discrete-event simulation of a multi-stage laptop manufacturing system. We carried out input analysis on interarrival times and processing-time datasets, using AIC, BIC, KS testing, and maximum likelihood estimation to select probability models. The simulation incorporated blocking, rework, inventory control, component matching, and order-level synchronisation. The project developed my skills in input modelling, system diagnosis, experimental simulation, and operational interpretation.
 
-## Teaching, Leadership, and Representation
+[Report](/projects/Multi-Stage_Laptop_Manufacturing_System_Simulation.pdf)
+
+## Teaching, Representation and Volunteering
 
 ### MathPALS Leader
-**Edinburgh University Students' Association / School of Mathematics, University of Edinburgh**  
-*April 2024–June 2026*
 
-- Led informal peer-assisted learning sessions for first-year Mathematics students in a supportive small-group environment.
-- Helped students discuss core course questions, understand abstract mathematical ideas, and develop confidence in problem solving.
-- Practised guiding discussion without simply giving away solutions and coordinated session preparation with other student leaders.
+**Edinburgh University Students' Association / School of Mathematics, University of Edinburgh** · Apr 2024 - June 2026
+
+Led weekly peer-assisted learning sessions for first-year Mathematics students, explaining abstract concepts and coordinating preparation with fellow leaders. Recognised as a MathPALS Leader in 2024/25 and a returning leader in 2025/26.
 
 ### Student Representative
-**Edinburgh University Students' Association / School of Mathematics, University of Edinburgh**  
-*September 2024–June 2025*
 
-- Represented Mathematics students by collecting feedback on teaching, assessment, workload, resources, and academic experience.
-- Communicated student concerns and suggestions through representative channels and staff-student liaison mechanisms.
-- Developed communication, coordination, and problem-solving skills by translating student feedback into constructive recommendations.
+**Edinburgh University Students' Association / School of Mathematics, University of Edinburgh** · Sept 2024 - June 2025
+
+Represented students on the Mathematics (MMath Hons) programme in 2024/25, gathering feedback and presenting it at Student–Staff Liaison Committee meetings to support teaching and course improvements.
 
 ### Student Volunteer
-**Edinburgh University Students' Association / Saltire Awards**  
-*2025*
 
-- Completed at least **25 hours** of volunteering and received the Saltire Awards “The Approach” certificate.
+**Edinburgh University Students' Association / Saltire Awards** · 2025
+
+Completed at least 25 hours of volunteering with Edinburgh University Students' Association and received the Saltire Awards 'The Approach' certificate in recognition of my contribution to student life and the wider community. This experience broadened my involvement beyond academic study and reflects a sustained commitment to volunteering, community engagement, and supporting student activities.
 
 ### Volunteer / Outstanding Volunteer
-**Yunnan Nationalities Museum, Kunming, China**  
-*2021–2023*
 
-- Volunteered in public-facing museum cultural service and helped support the communication of Yunnan's multi-ethnic cultural heritage.
-- Recognised as an **Outstanding Volunteer** for strong performance in volunteering activities.
+**Yunnan Nationalities Museum, Kunming, China** · 2021 - 2023
 
----
+Served as a volunteer at Yunnan Nationalities Museum and received the title of 'Outstanding Volunteer' for excellent performance during the museum's volunteer service activities. This experience involved public-facing cultural service in a museum setting, supporting the communication of Yunnan's diverse ethnic cultural heritage to visitors. It helped me develop a stronger sense of responsibility, cultural awareness, and confidence in communicating with people from different backgrounds.
 
-## Awards and Distinctions
+## Academic Achievements
 
-- **Napier Medal and Gangadhar Balwant Gadgil Prize**, University of Edinburgh, 2026. Awarded for the most distinguished performance in the fourth year.
-- **United Kingdom Best Pairs Entry**, Simon Marais Mathematics Competition, 2025. Highest-scoring UK pairs entry in the West Division, achieved with Kevin Zhao.
-- **Top 3 in Programme / Top 5% in Year Group**, School of Mathematics, University of Edinburgh, 2025. Ranked 3rd out of 24 in programme and 4th out of 120 in year group for 2024/25.
-- **Kelland Memorial Prize**, University of Edinburgh, 2024. Awarded for distinguished performance as a direct entrant into second-year Mathematics.
-- **William and Isabella Dick Prize**, University of Edinburgh, 2024. Awarded for outstanding performance in second-year Mathematics.
-- **School of Mathematics Vacation Scholarship**, University of Edinburgh, 2024. Awarded summer research funding for supervised vacation research in mathematics.
-- **Top 25% Worldwide**, Euclid Mathematics Contest, 2023. Certificate of Distinction in the University of Waterloo CEMC Euclid Contest.
-- **Third Prize**, China Mathematical Olympiad, Provincial Level, 2021.
+- **Napier Medal and Gangadhar Balwant Gadgil Prize (2025/26)**. Awarded for distinguished performance in fourth-year Mathematics at the University of Edinburgh.
+- **United Kingdom Best Pairs Entry (2025)**. Together with Kevin Zhao, achieved the highest-scoring pairs entry from the United Kingdom in the West Division of the 2025 Simon Marais Mathematics Competition, with a score of 21. The official results list our pair as the United Kingdom's Best pairs entry by country. This distinction is especially meaningful to me because the competition emphasises creative, proof-based mathematical problem solving at university level rather than routine computation alone. Results can be found [here](https://www.simonmarais.org/west-division.html).
+- **3/24 in programme; 4/120 in year group (2024/25)**. School of Mathematics academic rankings for 2024/25: 3rd of 24 within the programme and 4th of 120 in the year group.
+- **Kelland Memorial Prize (2023/24)**. Awarded for distinguished performance as a direct entrant to Year 2 taking Mathematics courses for the first time at the University of Edinburgh.
+- **William and Isabella Dick Prize (2023/24)**. Awarded for distinguished performance in second-year degree examinations at the University of Edinburgh.
+- **Top 25% Worldwide in Euclid Mathematics Contest (2023)**. Placed in the top 25% worldwide in the Euclid Mathematics Contest, which corresponds to a Certificate of Distinction under the official award structure of the contest. Organised by the Centre for Education in Mathematics and Computing at the University of Waterloo, the Euclid Contest is one of the best-known international pre-university mathematics competitions and places strong emphasis on rigorous written solutions as well as problem-solving ability. Official contest information can be found [here](https://cemc.uwaterloo.ca/contests/euclid).
+- **Third Prize in China Mathematical Olympiad (Province) (2021)**. Awarded Third Prize at provincial level in the China Mathematical Olympiad competition track. This distinction reflects sustained training and strong performance in olympiad-style mathematical problem solving during secondary school.
 
----
+## Skills and Additional Information
 
-## Technical Skills
-
-**Mathematics and theoretical preparation**  
-Rigorous proof writing, mathematical exposition, algebra, commutative algebra, logic, analysis, numerical linear algebra, optimisation modelling, statistical modelling, simulation, and validation.
-
-**Programming and computational tools**  
-Python, NumPy, Pandas, Matplotlib, PyTorch, R, Google OR-Tools CP-SAT, TypeScript, VS Code Extension API, MathJax, Xpress, Simul8, Excel VBA.
-
-**Developing research tools and interests**  
-Lean 4, Coq/Rocq, Isabelle/HOL, SAT/SMT solving, Z3, theorem proving, quantum programming and verification tools.
-
-**Academic and professional tools**  
-LaTeX, Overleaf, Git, GitHub, Microsoft Word, Excel, PowerPoint, Adobe Photoshop.
-
-**Languages**  
-Chinese: native.  
-English: fluent.
-
----
-
-## Additional Interests
-
-- Piano, with Level 10 certificate.
-- Reading, photography, Sudoku, and badminton.
-
----
-
-## References
-
-Available upon request.
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"dataByLocale":{"zh":{"type":"text","config":{"type":"text","title":"简历","source":"cv.md"},"content":"$3"},"en":{"type":"text","config":{"type":"text","title":"CV","source":"cv.md"},"content":"$4"}},"defaultLocale":"en"}],["$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"VRp2m6NXZNSTo9eW5Hom7"}
+- **Computing and development:** Python, NumPy, Pandas, Matplotlib, PyTorch, R, Google OR-Tools CP-SAT, TypeScript, React, Node.js, SQLite, Git/GitHub, LaTeX, Xpress, Simul8 and Excel VBA.
+- **Proof tools:** Lean (exploratory use).
+- **Languages:** English; Chinese (Mandarin).
+- **Interests:** Mathematics teaching, piano, photography and badminton.
+- **Public learning materials:** [Undergraduate mathematics notes and skills labs](/more/).
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"dataByLocale":{"zh":{"type":"text","config":{"type":"text","title":"简历","source":"cv.md"},"content":"$3"},"en":{"type":"text","config":{"type":"text","title":"CV","source":"cv.md"},"content":"$4"}},"defaultLocale":"en"}],["$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"WnPM-OidFL8tfOUMB1sN7"}
 5:["$","script","script-0",{"src":"/_next/static/chunks/0pio9l_h4sf03.js","async":true}]
-6:["$","script","script-1",{"src":"/_next/static/chunks/109g9m2a3hzoi.js","async":true}]
+6:["$","script","script-1",{"src":"/_next/static/chunks/18byr7b8efhz1.js","async":true}]
 7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
 a:null
