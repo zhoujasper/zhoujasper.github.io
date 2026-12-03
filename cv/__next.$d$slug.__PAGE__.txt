@@ -2,7 +2,7 @@
 2:I[21062,["/_next/static/chunks/0shfa0w7vx3ty.js","/_next/static/chunks/09.oixl_l63s~.js","/_next/static/chunks/0iw2vjq4a6d0m.js","/_next/static/chunks/0sn6qqg36~2tn.js","/_next/static/chunks/0pio9l_h4sf03.js","/_next/static/chunks/18byr7b8efhz1.js"],"default"]
 8:I[97367,["/_next/static/chunks/0shfa0w7vx3ty.js","/_next/static/chunks/09.oixl_l63s~.js","/_next/static/chunks/0iw2vjq4a6d0m.js","/_next/static/chunks/0sn6qqg36~2tn.js"],"OutletBoundary"]
 9:"$Sreact.suspense"
-3:T3578,# 周靖人（Jasper Zhou）
+3:T35a4,# 周靖人（Jasper Zhou）
 
 牛津大学赫特福德学院，MSc in Mathematics and Foundations of Computer Science 在读（2026–2027）。
 
@@ -53,7 +53,7 @@ Oxford, United Kingdom · [pianoart@zhoujingren.com](mailto:pianoart@zhoujingren
 
 我开发的 Figura 是面向数学写作的浏览器绘图工具，支持自动机、范畴图、电路、几何与 ZX-calculus 图形，提供 KaTeX 数学标签及可编辑的 TikZ 导入导出。多页面、图层和可配置工具栏支持不同绘图流程。
 
-[GitHub](https://github.com/zhoujasper/Figura)
+[打开应用](https://figura.6pin.work) · [GitHub](https://github.com/zhoujasper/Figura)
 
 ### Silk Math Preview
 
@@ -154,7 +154,7 @@ Oxford, United Kingdom · [pianoart@zhoujingren.com](mailto:pianoart@zhoujingren
 - **语言：** 英语、中文（普通话）。
 - **兴趣：** 数学教学、钢琴、摄影、羽毛球。
 - **公开学习资料：** [本科数学笔记与技能实验](/more/)。
-4:T33f5,# Jingren (Jasper) Zhou
+4:T341d,# Jingren (Jasper) Zhou
 
 MSc student in Mathematics and Foundations of Computer Science, Hertford College, University of Oxford (2026–2027).
 
@@ -205,7 +205,7 @@ I develop a browser-based ZX-calculus editor with interactive diagrams, LaTeX im
 
 I develop Figura, a browser-based diagram editor for mathematical writing. It supports automata, category diagrams, circuits, geometry and ZX-calculus, with KaTeX labels and editable TikZ import and export. Pages, layers and configurable toolbars support different diagramming workflows.
 
-[GitHub](https://github.com/zhoujasper/Figura)
+[Open app](https://figura.6pin.work) · [GitHub](https://github.com/zhoujasper/Figura)
 
 ### Silk Math Preview
 
@@ -306,7 +306,7 @@ Served as a volunteer at Yunnan Nationalities Museum and received the title of '
 - **Languages:** English; Chinese (Mandarin).
 - **Interests:** Mathematics teaching, piano, photography and badminton.
 - **Public learning materials:** [Undergraduate mathematics notes and skills labs](/more/).
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"dataByLocale":{"zh":{"type":"text","config":{"type":"text","title":"简历","source":"cv.md"},"content":"$3"},"en":{"type":"text","config":{"type":"text","title":"CV","source":"cv.md"},"content":"$4"}},"defaultLocale":"en"}],["$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"WnPM-OidFL8tfOUMB1sN7"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"dataByLocale":{"zh":{"type":"text","config":{"type":"text","title":"简历","source":"cv.md"},"content":"$3"},"en":{"type":"text","config":{"type":"text","title":"CV","source":"cv.md"},"content":"$4"}},"defaultLocale":"en"}],["$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"rbCKxWgPZQxZX_hn7eXtg"}
 5:["$","script","script-0",{"src":"/_next/static/chunks/0pio9l_h4sf03.js","async":true}]
 6:["$","script","script-1",{"src":"/_next/static/chunks/18byr7b8efhz1.js","async":true}]
 7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
